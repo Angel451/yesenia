@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogar Pro - Cyber Edition</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Smart<span>Hogar</span></div>
+        <nav>
+            <button class="filter-btn active" data-filter="all">🚀 Todo</button>
+            <button class="filter-btn ft-living" data-filter="sala">🛋️ Sala</button>
+            <button class="filter-btn ft-kitchen" data-filter="cocina">🍳 Cocina</button>
+            <button class="filter-btn ft-bed" data-filter="dormitorio">🛏️ Dormitorio</button> 
+        </nav>
+    </header>
+
+    <main class="product-container">
+        
+        <div class="product-card card-living" data-category="sala" data-aos="fade-up" data-tilt>
+            <div class="badge-flash bdg-new">Nuevo</div>
+            <img src="https://images.unsplash.com/photo-1583847268964-b28dc2f51f92?w=500" alt="Lámpara">
+            <div class="details">
+                <h3>Lámpara Aura</h3>
+                <p>Iluminación inteligente RGB.</p>
+                <div class="purchase-row">
+                    <span class="price">$1,200</span>
+                    <button class="buy-btn">Pedir</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card card-kitchen" data-category="cocina" data-aos="fade-up" data-tilt>
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=500" alt="Cafetera">
+            <div class="details">
+                <h3>Cafetera Neo</h3>
+                <p>Express en 30 segundos.</p>
+                <div class="purchase-row">
+                    <span class="price">$4,500</span>
+                    <button class="buy-btn">Pedir</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card card-bed" data-category="dormitorio" data-aos="fade-up" data-tilt>
+            <div class="badge-flash bdg-sale">Oferta</div>
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500" alt="Cama">
+            <div class="details">
+                <h3>Set Sábanas Silk</h3>
+                <p>1000 hilos tacto seda.</p>
+                <div class="purchase-row">
+                    <span class="price">$2,100</span>
+                    <button class="buy-btn">Pedir</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card card-living" data-category="sala" data-aos="fade-up" data-tilt>
+            <img src="https://images.unsplash.com/photo-1594913785162-e678ac0523da?w=500" alt="Silla">
+            <div class="details">
+                <h3>Silla Ergonómica</h3>
+                <p>Máximo confort lumbar.</p>
+                <div class="purchase-row">
+                    <span class="price">$3,800</span>
+                    <button class="buy-btn">Pedir</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card card-living" data-category="sala" data-aos="fade-up" data-tilt>
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=500" alt="Mesa">
+            <div class="details">
+                <h3>Mesa Minimalist</h3>
+                <p>Madera de roble tratada.</p>
+                <div class="purchase-row">
+                    <span class="price">$5,200</span>
+                    <button class="buy-btn">Pedir</button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
